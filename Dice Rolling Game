@@ -1,0 +1,19 @@
+import random
+
+while True:
+  choice=input("Roll the Dice? (y/n):").lower()
+  Times= int(input("How many Times you want to Roll:"))
+  count=0
+  while count<=Times:
+    if choice=='y':
+      die1= random.randint(1,6)
+      die2= random.randint(1,6)
+      print(f'({die1},{die2}),count+=1')
+      count+=1
+      print("Count:" ,count)
+    elif choice == 'n':
+      print('Thanks for playing')
+      break
+    else:
+      print("Invalid choice!")
+      
